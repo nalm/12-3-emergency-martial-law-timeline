@@ -2,7 +2,23 @@
 <html lang="ko">
 <head>
 <meta charset="UTF-8">
-<title>12.3 비상계엄 사건 인터랙티브 타임라인</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>12·3 비상계엄 타임라인 — 시간순·인물별 주요 사건</title>
+<meta name="description" content="2024년 12월 3일 비상계엄 선포를 전후해 일어난 사건을 시간순으로 정리했습니다. 인물과 단계를 선택하거나 키워드를 검색해 같은 시간대에 누가 무엇을 했는지 비교할 수 있습니다.">
+<link rel="canonical" href="https://nalm.github.io/12-3-emergency-martial-law-timeline/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="nalm">
+<meta property="og:title" content="12·3 비상계엄 타임라인 — 시간순·인물별 주요 사건">
+<meta property="og:description" content="2024년 12월 3일 비상계엄 선포를 전후해 일어난 사건을 시간순으로 정리했습니다. 인물과 단계를 선택하거나 키워드를 검색해 같은 시간대에 누가 무엇을 했는지 비교할 수 있습니다.">
+<meta property="og:url" content="https://nalm.github.io/12-3-emergency-martial-law-timeline/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="12·3 비상계엄 타임라인 — 시간순·인물별 주요 사건">
+<meta name="twitter:description" content="2024년 12월 3일 비상계엄 선포를 전후해 일어난 사건을 시간순으로 정리했습니다. 인물과 단계를 선택하거나 키워드를 검색해 같은 시간대에 누가 무엇을 했는지 비교할 수 있습니다.">
+<meta property="og:image" content="https://www.nalm.info/assets/work-og/martial-law-timeline.png">
+<meta property="og:image:alt" content="12·3 비상계엄 타임라인 — 시간순·인물별 주요 사건">
+<meta name="twitter:image" content="https://www.nalm.info/assets/work-og/martial-law-timeline.png">
+<meta name="twitter:image:alt" content="12·3 비상계엄 타임라인 — 시간순·인물별 주요 사건">
 <style>
   * { box-sizing: border-box; }
   html, body {
@@ -151,6 +167,10 @@
   .legend span.lg b { display: inline-block; width: 10px; height: 10px; border-radius: 2px; }
 
   @media (max-width: 768px) {
+    .controls .group { max-width: 100%; overflow-x: auto; }
+    .controls .group > * { flex-shrink: 0; }
+    .person-row { max-height: 15vh; overflow-y: auto; }
+    .table-wrap { min-height: 200px; }
     .controls input[type=search] { width: 140px; }
     table.tl thead th, table.tl tbody td { min-width: 140px; max-width: 160px; font-size: 11px; }
     table.tl thead th.time-col, table.tl tbody td.time-cell { min-width: 120px; max-width: 130px; }
